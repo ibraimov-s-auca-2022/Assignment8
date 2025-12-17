@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-image: url(https://cdn.imgchest.com/files/myd5crddq4b.png);
+  background-repeat: no-repeat;
+  max-width: 1143px;
+  min-height: 1583px;
+  font-size: 2rem;
+  opacity: 0.5;
+  color: blue;
+}
+.container > * {
+  border: 2px dashed blue;
+}
+
+.container {
+  display: grid;
+  grid-template-rows: 65px 295px 435px 340px 60px;
+  grid-template-columns: 300px 570px 370px;
+
+  grid-template-areas:
+    "one one one"
+    "six two two"
+    "tree tree seven"
+    "four four four"
+    "five five five";
+}
+
+.box1 {
+  grid-area: one;
+}
+
+.box2 {
+  grid-area: two;
+}
+
+.box3 {
+  grid-area: tree;
+}
+
+.box4 {
+  grid-area: four;
+}
+
+.box5 {
+  grid-area: five;
+}
+
+.box6 {
+  grid-area: six;
+  display: flex;
+  background-color: green;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  list-style: none;
+  height: 5px;
+  gap: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 13px;
+  color: white;
+}
+.menu .pill {
+  border: 2px solid white;
+  border-radius: 9999px;
+  line-height: 1;
+}
+
+.menu li {
+  padding: 11px 15px;
+  text-transform: uppercase;
+  color: white; /* выбранный цвет текста */
+  border-bottom: 1px solid white;
+}
+
+.box7 {
+  grid-area: seven;
+}
+
+@media (max-width: 500px) {
+  .container {
+    grid-template-columns: 100%;
+    grid-template-rows: auto;
+
+    grid-template-areas:
+      "one"
+      "six"
+      "two"
+      "three"
+      "sevem"
+      "four"
+      "five";
+  }
+}
+
+img:nth-of-type(1) {
+  display: none;
+}
+body {
+  background-image: none;
+  opacity: 1;
+}
